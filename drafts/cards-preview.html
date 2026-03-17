@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cards Block Preview</title>
+  <link rel="stylesheet" href="../styles/styles.css">
+  <link rel="stylesheet" href="../blocks/cards/cards.css">
+  <style>
+    body { font-family: Roboto, Arial, sans-serif; margin: 0; padding: 0; background: #f6f8fb; }
+    .section { max-width: 1200px; margin: 0 auto; padding: 40px 24px; }
+    .section h2 { font-size: 32px; font-weight: 700; color: #333; margin-bottom: 8px; }
+    .section > p { font-size: 16px; color: #333; line-height: 1.5; margin-bottom: 24px; }
+  </style>
+</head>
+<body class="appear">
+  <main>
+    <div class="section">
+      <h2>In-Home Program &amp; Services</h2>
+      <p>Browse services designed to make your home more efficient, saving you money and energy.</p>
+      <div class="cards block" data-block-name="cards" data-block-status="loaded">
+        <div><div>
+          <h3>Home Energy Squad</h3>
+          <p>Get on-the-spot upgrades and a personalized plan to reduce energy use.</p>
+          <p><strong>Best for:</strong> Homeowners</p>
+          <p><a href="#">Schedule a Visit</a></p>
+        </div></div>
+        <div><div>
+          <h3>Home Energy Audit</h3>
+          <p>Work with an energy professional to find ways to save on energy costs in your home.</p>
+          <p><a href="#">Schedule a Visit</a></p>
+        </div></div>
+        <div><div>
+          <h3>Refrigerator Recycling</h3>
+          <p>Get paid when we haul away and recycle your old refrigerator or freezer.</p>
+          <p><strong>Best for:</strong> Homeowners</p>
+          <p><a href="#">Go to Fridge Recycling</a></p>
+        </div></div>
+        <div><div>
+          <h3>Home Repair Plans</h3>
+          <p>HomeServe offers plans to protect against costly home repairs.</p>
+          <p><strong>Best for:</strong> Homeowners</p>
+          <p><a href="#">Go to Repair Plans</a></p>
+        </div></div>
+        <div><div>
+          <h3>Whole Home Efficiency</h3>
+          <p>Explore a variety of projects, and save on improving your home's efficiency.</p>
+          <p><strong>Best for:</strong> Homeowners</p>
+          <p><a href="#">Go to Whole Home Efficiency</a></p>
+        </div></div>
+        <div><div>
+          <h3>Income-Qualified Weatherization</h3>
+          <p>Qualified residents can receive free help to reduce energy bills.</p>
+          <p><strong>Best for:</strong> Homeowners</p>
+          <p><a href="#">Go to IQ Weatherization</a></p>
+        </div></div>
+        <div><div>
+          <h3>Energy Efficiency Financing</h3>
+          <p>Take advantage of financing options for energy-efficient home upgrades.</p>
+          <p><strong>Best for:</strong> Homeowners</p>
+          <p><a href="#">Go to Financing</a></p>
+        </div></div>
+        <div><div>
+          <h3>EV Charging</h3>
+          <p>Lower your cost of charging at home with our EV programs.</p>
+          <p><strong>Best for:</strong> Homeowners</p>
+          <p><a href="#">Go to EV Programs</a></p>
+        </div></div>
+      </div>
+    </div>
+  </main>
+  <script type="module">
+    import decorate from '../blocks/cards/cards.js';
+    const block = document.querySelector('.cards');
+    decorate(block);
+  </script>
+</body>
+</html>
